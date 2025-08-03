@@ -10,14 +10,14 @@ interface VideoCardProps {
 
 export function VideoCard(props: VideoCardProps) {
   return (
-    <div className="p-3">
+    <div className="p-3 cursor-pointer">
       <img src={props.image} alt="" className="rounded-lg"/>
       <div className="grid grid-cols-12 pt-2 pl-2">
         <div className="col-span-1">
           <img src={props.thumbImg} alt="" className="rounded-full" />
         </div>
         <div className="col-span-11 pl-4">
-          <div className=" text-bold">
+          <div>
             {props.title}
           </div>
           <div className="text-gray-400 text-base">{props.owner}</div>
